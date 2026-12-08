@@ -1,1 +1,3 @@
 # Chicago-Beach-Dashboard
+## wesbite URL: https://teganlochner.github.io/Chicago-Beach-Dashboard/
+### My final project is an informational dashboard for environmental conditions at beaches in Chicago. Currently, the city of Chicago issues beach information through texts, but creating a dashboard will allow people to understand the conditions of each beach spatially. Furthermore, I have analyzed the accuracy of the existing beach advisory predicition model that the City of Chicago currently uses, and proposed a new one that improves the prediction by up to 15%. All of the data is be collected from the Chicago Data Portal.
